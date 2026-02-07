@@ -1,0 +1,7 @@
+{
+  "name": "Thambnail Premium",
+  "description": "A high-performance AI media toolkit for transcription, translation, and content creation with a premium neon aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
